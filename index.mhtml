@@ -1,0 +1,86 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/DELL/Desktop/projects/learning_nodejs/index.html
+Subject: index.html
+Date: Mon, 23 Feb 2026 22:56:47 +0200
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--dDwjG76trqp1NxeNmwftdygGgPKm5J6jZsyuc4cNEH----"
+
+
+------MultipartBoundary--dDwjG76trqp1NxeNmwftdygGgPKm5J6jZsyuc4cNEH----
+Content-Type: text/html
+Content-ID: <frame-E240535821D34214A1053C4B8693A727@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/DELL/Desktop/projects/learning_nodejs/index.html
+
+<!DOCTYPE html><html lang=3D"ar"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-bb4f929a-36ef-4c25-a9a6-166ae5ac7cf5@mhtml.blink" />
+
+<title>index.html</title>
+
+
+</head>
+
+<body>
+
+<div>
+    <button>=D8=A7=D8=B6=D8=BA=D8=B7=D9=8A =D9=87=D9=86=D8=A7   =E2=9D=A4=
+=EF=B8=8F</button>
+    <div id=3D"message">  =D8=AD=D9=82=D9=83 =D8=B9=D9=84=D9=8A=D8=A7 =D8=
+=B9=D9=84=D8=B4=D8=A7=D9=86 =D9=85=D8=B3=D8=A7=D9=84=D8=AA=D8=B4 =D8=B9=D9=
+=84=D9=8A=D9=83=D9=8A =D8=A7=D9=84=D9=83=D8=A7=D9=85 =D9=8A=D9=88=D9=85 =D8=
+=A7=D9=84=D9=8A =D9=81=D8=A7=D8=AA=D9=88
+         =D8=A8=D8=B3 =D9=88=D8=A7=D9=84=D9=84=D9=87 =D8=A7=D9=86=D8=A7 =D9=
+=85=D9=82=D8=AF=D8=B1=D8=AA=D8=B4 =D8=A7=D9=83=D9=84=D9=85=D9=83 =D9=88=D8=
+=A7=D9=86=D8=AA =D8=A8=D8=AA=D8=AD=D8=A8=D9=8A =D8=A7=D8=AE=D9=88=D9=8A=D8=
+=A7 =D9=88=D9=81=D9=8A =D9=86=D9=81=D8=B3 =D8=A7=D9=84=D9=88=D9=82=D8=AA=20
+         =D8=A7=D9=86=D8=A7 =D9=85=D9=83=D9=86=D8=AA=D8=B4 =D9=82=D8=A7=D8=
+=AF=D8=B1 =D8=A7=D8=B4=D9=88=D9=81=D9=88 =D8=A7=D9=88 =D8=A7=D8=AA=D9=83=D9=
+=84=D9=85 =D9=85=D8=B9=D8=A7 =D9=88=D8=A7=D9=86=D8=A7 =D8=A7=D9=86=D8=A7 =
+=D8=A8=D8=AD=D8=A8=D9=83 =D9=88=D8=A7=D9=86=D8=AA =D8=A8=D8=AA=D8=AD=D8=A8=
+=D9=8A
+          =D8=B9=D9=85=D9=88=D9=85=D8=A7 =D9=83=D8=A7=D9=86 =D9=81=D9=8A =
+=D9=83=D8=B0=D8=A7 =D8=AD=D8=A7=D8=AC=D9=87 =D8=AF=D8=AE=D9=84=D9=87 =D9=81=
+=D9=8A =D8=A8=D8=B9=D8=B6=D9=87=D8=A7 =D9=81=D8=A7 =D9=88=D8=A7=D9=84=D9=84=
+=D9=87=20
+          =D8=B3=D8=A7=D9=86=D8=A7 =D9=85=D8=AA=D9=84=D8=BA=D8=A8=D8=B7 =D9=
+=88=D8=AC=D9=88=D8=A7=D9=8A=D8=A7 =D8=AD=D8=A7=D8=AC=D8=A7=D8=AA =D9=83=D8=
+=AA=D9=8A=D8=B1 =D9=85=D8=AA=D9=84=D8=BA=D8=A8=D8=B7=D9=87 =D8=A8=D8=B3 =D9=
+=83=D9=86=D8=AA =D9=83=D9=84 =D8=A7=D9=84=D9=8A  </div>
+</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--dDwjG76trqp1NxeNmwftdygGgPKm5J6jZsyuc4cNEH----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-bb4f929a-36ef-4c25-a9a6-166ae5ac7cf5@mhtml.blink
+
+@charset "utf-8";
+
+body { margin: 0px; height: 100vh; background: radial-gradient(circle, rgb(=
+26, 0, 26), rgb(0, 0, 0)); display: flex; justify-content: center; align-it=
+ems: center; overflow: hidden; font-family: Arial; color: white; text-align=
+: center; }
+
+button { padding: 15px 30px; font-size: 22px; background-color: red; color:=
+ white; border: none; border-radius: 40px; cursor: pointer; transition: 0.3=
+s; }
+
+button:hover { transform: scale(1.1); background-color: darkred; }
+
+#message { display: none; font-size: 40px; margin-top: 20px; color: pink; t=
+ext-shadow: red 0px 0px 20px; }
+
+.explosion { position: absolute; font-size: 20px; pointer-events: none; ani=
+mation: 1s ease-out 0s 1 normal forwards running explode; }
+
+@keyframes explode {=20
+  0% { transform: translate(0px, 0px) scale(1); opacity: 1; }
+  100% { transform: translate(var(--x), var(--y)) scale(2); opacity: 0; }
+}
+------MultipartBoundary--dDwjG76trqp1NxeNmwftdygGgPKm5J6jZsyuc4cNEH------
